@@ -1,0 +1,126 @@
+GET / HTTP/1.1: Host: 127.0.0.1:8080
+GET / HTTP/1.1: User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+GET / HTTP/1.1: Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8
+GET / HTTP/1.1: Accept-Encoding: gzip, deflate, br, zstd
+GET / HTTP/1.1: Accept-Language: es-419,es;q=0.7
+GET / HTTP/1.1: Connection: keep-alive
+GET / HTTP/1.1: Referer: https://idx.google.com/
+GET / HTTP/1.1: Sec-Ch-Ua: "Not:A-Brand";v="99", "Brave";v="145", "Chromium";v="145"
+GET / HTTP/1.1: Sec-Ch-Ua-Arch: "x86"
+GET / HTTP/1.1: Sec-Ch-Ua-Bitness: "64"
+GET / HTTP/1.1: Sec-Ch-Ua-Full-Version-List: "Not:A-Brand";v="99.0.0.0", "Brave";v="145.0.0.0", "Chromium";v="145.0.0.0"
+GET / HTTP/1.1: Sec-Ch-Ua-Mobile: ?0
+GET / HTTP/1.1: Sec-Ch-Ua-Model: ""
+GET / HTTP/1.1: Sec-Ch-Ua-Platform: "Windows"
+GET / HTTP/1.1: Sec-Ch-Ua-Platform-Version: "19.0.0"
+GET / HTTP/1.1: Sec-Ch-Ua-Wow64: ?0
+GET / HTTP/1.1: Sec-Fetch-Dest: iframe
+GET / HTTP/1.1: Sec-Fetch-Mode: navigate
+GET / HTTP/1.1: Sec-Fetch-Site: cross-site
+GET / HTTP/1.1: Sec-Fetch-Storage-Access: none
+GET / HTTP/1.1: Sec-Gpc: 1
+GET / HTTP/1.1: Sec-User-Ip: 10.20.20.207
+GET / HTTP/1.1: Upgrade-Insecure-Requests: 1
+GET / HTTP/1.1: X-Forwarded-Host: 8080-firebase-chat-rust-1772577210947.cluster-dwvm25yncracsxpd26rcd5ja3m.cloudworkstations.dev
+GET / HTTP/1.1: X-Goog-Workstations-Endpoint: workstations-d3f406ca-2304-4e0b-b4ed-ce3e0acb2a9e.us-central1-c.c.monospace-15.internal.:980
+GET / HTTP/1.1: 
+Sebas: Buenos días
+Luis: Buenos Dias Sebastian, como está?
+Luis: /users
+Joss: Probando Probando
+GET / HTTP/1.1: Host: 127.0.0.1:8080
+GET / HTTP/1.1: User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+GET / HTTP/1.1: Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8
+GET / HTTP/1.1: Accept-Encoding: gzip, deflate, br, zstd
+GET / HTTP/1.1: Accept-Language: es-419,es;q=0.7
+GET / HTTP/1.1: Connection: keep-alive
+GET / HTTP/1.1: Referer: https://studio.firebase.google.com/
+GET / HTTP/1.1: Sec-Ch-Ua: "Not:A-Brand";v="99", "Brave";v="145", "Chromium";v="145"
+GET / HTTP/1.1: Sec-Ch-Ua-Arch: "x86"
+GET / HTTP/1.1: Sec-Ch-Ua-Bitness: "64"
+GET / HTTP/1.1: Sec-Ch-Ua-Full-Version-List: "Not:A-Brand";v="99.0.0.0", "Brave";v="145.0.0.0", "Chromium";v="145.0.0.0"
+GET / HTTP/1.1: Sec-Ch-Ua-Mobile: ?0
+GET / HTTP/1.1: Sec-Ch-Ua-Model: ""
+GET / HTTP/1.1: Sec-Ch-Ua-Platform: "Windows"
+GET / HTTP/1.1: Sec-Ch-Ua-Platform-Version: "19.0.0"
+GET / HTTP/1.1: Sec-Ch-Ua-Wow64: ?0
+GET / HTTP/1.1: Sec-Fetch-Dest: iframe
+GET / HTTP/1.1: Sec-Fetch-Mode: navigate
+GET / HTTP/1.1: Sec-Fetch-Site: cross-site
+GET / HTTP/1.1: Sec-Fetch-Storage-Access: none
+GET / HTTP/1.1: Sec-Gpc: 1
+GET / HTTP/1.1: Sec-User-Ip: 179.50.179.141
+GET / HTTP/1.1: Upgrade-Insecure-Requests: 1
+GET / HTTP/1.1: X-Forwarded-Host: 8080-firebase-chat-rust-1772577210947.cluster-dwvm25yncracsxpd26rcd5ja3m.cloudworkstations.dev
+GET / HTTP/1.1: X-Goog-Workstations-Endpoint: workstations-d3f406ca-2304-4e0b-b4ed-ce3e0acb2a9e.us-central1-c.c.monospace-15.internal.:980
+GET / HTTP/1.1: 
+Luis: Probando
+Sebas: Probando
+Joss: Probando
+Sebas: Hola
+Joss: Hola tonto
+Carlos: Hola tonto
+Sebas: Hola tonto
+Sebas: Hola *****
+Joss: /USERS
+Joss: /usuarios
+Joss: 
+Joss: /users
+Joss: /QUIEN
+GET / HTTP/1.1: Host: 127.0.0.1:8080
+GET / HTTP/1.1: User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+GET / HTTP/1.1: Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8
+GET / HTTP/1.1: Accept-Encoding: gzip, deflate, br, zstd
+GET / HTTP/1.1: Accept-Language: es-419,es;q=0.7
+GET / HTTP/1.1: Connection: keep-alive
+GET / HTTP/1.1: Referer: https://idx.google.com/
+GET / HTTP/1.1: Sec-Ch-Ua: "Not:A-Brand";v="99", "Brave";v="145", "Chromium";v="145"
+GET / HTTP/1.1: Sec-Ch-Ua-Arch: "x86"
+GET / HTTP/1.1: Sec-Ch-Ua-Bitness: "64"
+GET / HTTP/1.1: Sec-Ch-Ua-Full-Version-List: "Not:A-Brand";v="99.0.0.0", "Brave";v="145.0.0.0", "Chromium";v="145.0.0.0"
+GET / HTTP/1.1: Sec-Ch-Ua-Mobile: ?0
+GET / HTTP/1.1: Sec-Ch-Ua-Model: ""
+GET / HTTP/1.1: Sec-Ch-Ua-Platform: "Windows"
+GET / HTTP/1.1: Sec-Ch-Ua-Platform-Version: "19.0.0"
+GET / HTTP/1.1: Sec-Ch-Ua-Wow64: ?0
+GET / HTTP/1.1: Sec-Fetch-Dest: iframe
+GET / HTTP/1.1: Sec-Fetch-Mode: navigate
+GET / HTTP/1.1: Sec-Fetch-Site: cross-site
+GET / HTTP/1.1: Sec-Fetch-Storage-Access: none
+GET / HTTP/1.1: Sec-Gpc: 1
+GET / HTTP/1.1: Sec-User-Ip: 10.20.20.207
+GET / HTTP/1.1: Upgrade-Insecure-Requests: 1
+GET / HTTP/1.1: X-Forwarded-Host: 8080-firebase-chat-rust-1772577210947.cluster-dwvm25yncracsxpd26rcd5ja3m.cloudworkstations.dev
+GET / HTTP/1.1: X-Goog-Workstations-Endpoint: workstations-d3f406ca-2304-4e0b-b4ed-ce3e0acb2a9e.us-central1-c.c.monospace-15.internal.:980
+GET / HTTP/1.1: 
+Carlos: Hola
+GET / HTTP/1.1: Host: 127.0.0.1:8080
+GET / HTTP/1.1: User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+GET / HTTP/1.1: Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8
+GET / HTTP/1.1: Accept-Encoding: gzip, deflate, br, zstd
+GET / HTTP/1.1: Accept-Language: es-419,es;q=0.7
+GET / HTTP/1.1: Connection: keep-alive
+GET / HTTP/1.1: Referer: https://idx.google.com/
+GET / HTTP/1.1: Sec-Ch-Ua: "Not:A-Brand";v="99", "Brave";v="145", "Chromium";v="145"
+GET / HTTP/1.1: Sec-Ch-Ua-Arch: "x86"
+GET / HTTP/1.1: Sec-Ch-Ua-Bitness: "64"
+GET / HTTP/1.1: Sec-Ch-Ua-Full-Version-List: "Not:A-Brand";v="99.0.0.0", "Brave";v="145.0.0.0", "Chromium";v="145.0.0.0"
+GET / HTTP/1.1: Sec-Ch-Ua-Mobile: ?0
+GET / HTTP/1.1: Sec-Ch-Ua-Model: ""
+GET / HTTP/1.1: Sec-Ch-Ua-Platform: "Windows"
+GET / HTTP/1.1: Sec-Ch-Ua-Platform-Version: "19.0.0"
+GET / HTTP/1.1: Sec-Ch-Ua-Wow64: ?0
+GET / HTTP/1.1: Sec-Fetch-Dest: iframe
+GET / HTTP/1.1: Sec-Fetch-Mode: navigate
+GET / HTTP/1.1: Sec-Fetch-Site: cross-site
+GET / HTTP/1.1: Sec-Fetch-Storage-Access: none
+GET / HTTP/1.1: Sec-Gpc: 1
+GET / HTTP/1.1: Sec-User-Ip: 179.50.179.141
+GET / HTTP/1.1: Upgrade-Insecure-Requests: 1
+GET / HTTP/1.1: X-Forwarded-Host: 8080-firebase-chat-rust-1772577210947.cluster-dwvm25yncracsxpd26rcd5ja3m.cloudworkstations.dev
+GET / HTTP/1.1: X-Goog-Workstations-Endpoint: workstations-d3f406ca-2304-4e0b-b4ed-ce3e0acb2a9e.us-central1-c.c.monospace-15.internal.:980
+GET / HTTP/1.1: 
+Juan: Hola
+Sebas: Hola
+Carlos: Hola
+Carlos: Hola
