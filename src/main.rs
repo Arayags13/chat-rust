@@ -21,7 +21,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     let listener = TcpListener::bind("127.0.0.1:8080").await?;
     let usuarios: Usuarios = Arc::new(Mutex::new(HashMap::new()));
 
-    println!("🚀 Servidor de Chat con Colores iniciado en 127.0.0.1:8080");
+    println!("🚀 Servidor de Chat en Rust iniciado en 127.0.0.1:8080");
 
     loop {
         let (mut socket, _) = listener.accept().await?;
@@ -62,7 +62,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                                 
                                 let map = usuarios_map.lock().await;
                                 if let Some(target_tx) = map.get(destino) {
-                                    // Mensaje Privado: Color Cian
+                                    
                                     let _ = target_tx.send(format!("{}[Privado de {}]: {}{}", CLR_CYAN, username, msg_txt, CLR_RESET));
                                     let _ = writer.write_all(format!("{}Has enviado a {}: {}{}\n", CLR_CYAN, destino, msg_txt, CLR_RESET).as_bytes()).await;
                                 } else {
@@ -70,8 +70,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                                 }
                             }
                         } else {
-                            // --- CORRECCIÓN DE COLORES EN MENSAJE GLOBAL ---
-                            // Nombre en CIAN, mensaje en BLANCO, y RESET al final
+
                             let msg_global = format!(
                                 "{}{}{}: {}{}{}", 
                                 CLR_CYAN, username, CLR_RESET, 
